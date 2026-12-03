@@ -1,4 +1,4 @@
-# cloud-security-lab
+# Azure Security Operations Lab
 Personal Cloud Security Lab simulating a UK company.
 
 ## Focus Areas
