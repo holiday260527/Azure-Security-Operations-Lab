@@ -1,5 +1,8 @@
 # Azure Security Operations Lab
-Personal Cloud Security Lab simulating a UK company.
+
+Personal cloud security lab simulating a UK company.
+
+[English](README.md) · [中文](README.zh-CN.md)
 
 ## Focus Areas
 - Azure Security
@@ -9,7 +12,7 @@ Personal Cloud Security Lab simulating a UK company.
 - Infrastructure as Code (Terraform)
 - Automation
 
-## Architecture Architecture  
+## Architecture
 ```mermaid
 graph TD
     Internet --> AzureFirewall[Azure Firewall]
@@ -26,3 +29,4 @@ graph TD
     AMA --> DCR[Data Collection Rule]
     DCR --> LAW[Log Analytics Workspace]
     LAW --> Sentinel[Microsoft Sentinel]
+```
